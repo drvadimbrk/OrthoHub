@@ -131,6 +131,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Ortoped Giurgiu: consult și pașii următori](https://orthohub.ro/articole/ortoped-giurgiu): Ortoped în Giurgiu: cum te programezi, ce se lămurește la un consult, când ai nevoie de radiografie sau RMN și ce pași pot urma în București.
 - [Edem osos RMN: ce înseamnă și cât durează](https://orthohub.ro/articole/edem-osos): Edem osos RMN pe buletin? E un semn, nu un diagnostic. Cât durează după o lovitură, la alergători și în artroză, când descarci piciorul și când te grăbești.
 - [Fumatul și vindecarea fracturilor: cât contează](https://orthohub.ro/articole/fumat-oase): Fumat și vindecare fracturi: de ce se sudează osul mai greu la fumători, ce riscuri are operația și cu câte săptămâni înainte merită să te lași.
+- [Cum citești un RMN de genunchi: termenii](https://orthohub.ro/articole/rmn-genunchi): Cum citești un RMN de genunchi: ce înseamnă semnal intrameniscal, condromalacie, edem osos, chist Baker și cât de des apar la oameni care nu au nicio durere.
 
 ### Genunchi
 
@@ -250,6 +251,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Pronație dureroasă copil: cotul tras și ce faci](https://orthohub.ro/articole/cot-tras-copii): Pronație dureroasă copil: cotul tras apare când cel mic e tras de braț. Cum îl recunoști, ce manevră îl repune, de ce nu încerci singur și cum previi repetarea.
 - [Fractură cap radial: cât durează vindecarea](https://orthohub.ro/articole/fractura-cap-radial): Fractura capului radial apare după o cădere pe mână. Cât durează vindecarea, când ajunge gipsul scurt, când se operează și cum eviți redoarea cotului.
 - [Durere de cot: ce spune locul în care doare](https://orthohub.ro/articole/durere-cot): Durere de cot în exterior, în interior, în față sau în spate? Cauzele frecvente pe zone, testele pe care le poți face acasă și când ai nevoie de radiografie.
+- [Durere cot la sală: triceps, biceps, priză](https://orthohub.ro/articole/durere-cot-sala): Durere de cot la sală: cum deosebești tricepsul, bicepsul și epicondilita, ce schimbi la priză și exerciții și care sunt semnele de ruptură de tendon.
 
 ### Mână și încheietură
 
@@ -275,6 +277,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Chist pe deget lângă unghie: chistul mucoid](https://orthohub.ro/articole/chist-mucoid-deget): Chist pe deget, lângă unghie, cu lichid gelatinos? De obicei e un chist mucoid, legat de artroza articulației de sub el. De ce revine și cum se tratează.
 - [Durere la încheietură la flotări: ce schimbi](https://orthohub.ro/articole/durere-incheietura-flotari): Durere la încheietură la flotări, la scândură sau la yoga? De ce doare dosul mâinii, ce e chistul ascuns, ce adaptări ajută și când vii la consult.
 - [Durere degetul mare mână: cum afli de unde vine](https://orthohub.ro/articole/durere-mana-degetul-mare): Durere la degetul mare al mâinii: cum deosebești De Quervain de rizartroză, degetul în resort sau o entorsă, ce teste se fac și când mergi la medic.
+- [Tunel carpian după operație: când simptomele revin](https://orthohub.ro/articole/tunel-carpian-recidiva): Tunel carpian după operație: cât durează amorțeala, ce înseamnă recidivă sau decompresie incompletă, la ce ajută ecografia și EMG și ce opțiuni ai.
 
 ### Picior și gleznă
 
@@ -438,6 +441,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Cum se face PRP: de la sânge la infiltrație](https://orthohub.ro/articole/cum-se-prepara-prp): Cum se face PRP, pas cu pas: cât sânge se recoltează, ce separă centrifuga, de ce contează kitul și cât durează ședința până la infiltrația ecoghidată.
 - [PRP și doping la sportivi: ce spune lista WADA](https://orthohub.ro/articole/prp-doping): PRP și doping la sportivi: injectat local, PRP nu e interzis de WADA. Ce rămâne interzis (factori de creștere izolați, cortizon în competiție) și ce acte păstrezi.
 - [Acid hialuronic șold și umăr: ce arată studiile](https://orthohub.ro/articole/acid-hialuronic-sold-umar): Acid hialuronic la șold și umăr: de ce dovezile sunt mai slabe decât la genunchi, ce spun ghidurile, unde se folosește și de ce contează ghidajul ecografic.
+- [PRP la vârstnici: are sens după 70 de ani?](https://orthohub.ro/articole/prp-varstnici): PRP la vârstnici: ce se știe despre trombocite după 70 de ani, de ce contează mai mult stadiul artrozei decât vârsta și ce poți aștepta realist de la infiltrație.
 
 ### In English
 
