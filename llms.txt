@@ -266,6 +266,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Ortoped de mână: când mergi la consult](https://orthohub.ro/articole/chirurg-ortoped-mana): Ortoped de mână: tunel carpian, deget în resort, De Quervain, Dupuytren, fracturi. Când mergi la consult și ce arată studiile despre tratament.
 - [Canalul Guyon: amorțeala degetului mic](https://orthohub.ro/articole/sindrom-canal-guyon): Canalul Guyon și nervul ulnar: de ce amorțește degetul mic la bicicliști, cum îl deosebești de problema de la cot, ce arată ecografia și ce schimbi pe ghidon.
 - [Chist pe deget lângă unghie: chistul mucoid](https://orthohub.ro/articole/chist-mucoid-deget): Chist pe deget, lângă unghie, cu lichid gelatinos? De obicei e un chist mucoid, legat de artroza articulației de sub el. De ce revine și cum se tratează.
+- [Durere la încheietură la flotări: ce schimbi](https://orthohub.ro/articole/durere-incheietura-flotari): Durere la încheietură la flotări, la scândură sau la yoga? De ce doare dosul mâinii, ce e chistul ascuns, ce adaptări ajută și când vii la consult.
 
 ### Picior și gleznă
 
@@ -353,6 +354,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Pilates pentru durerea de spate: ce spun studiile](https://orthohub.ro/articole/pilates-spate): Pilates pentru durere de spate: cât ajută față de alte exerciții, de câte ori pe săptămână îl faci, ce mișcări adaptezi la hernie sau osteoporoză și cum începi.
 - [Nordic walking: ajută la genunchi, șold și spate?](https://orthohub.ro/articole/nordic-walking): Nordic walking (mersul cu bețe) ajută dovedit în artroza de șold. La genunchi nu scade încărcarea pe teren plat. Ce arată studiile, ce bețe alegi și cum începi.
 - [Curcuma pentru artroză: ajută sau nu?](https://orthohub.ro/articole/curcuma-artroza): Curcuma pentru artroză: cât scade durerea de genunchi în studii, de ce se adaugă piper, ce risc are pentru ficat și de ce nu merge cu anticoagulante.
+- [Baston corect: în ce mână și la ce înălțime](https://orthohub.ro/articole/baston-carje): Baston corect: se ține de obicei în mâna opusă piciorului dureros, cu mânerul la nivelul încheieturii. Reglaj, scări, cârje și când alegi cadrul de mers.
 
 ### Artrite, gută și boli inflamatorii
 
@@ -369,6 +371,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Dureri articulare după viroză: cât durează](https://orthohub.ro/articole/dureri-dupa-viroza): Dureri articulare după viroză sau COVID: de ce apar, cât durează, ce analize ajută și când e nevoie de reumatolog. Cifre din studii, explicate pe înțelesul tău.
 - [Condrocalcinoza: pseudoguta din genunchi](https://orthohub.ro/articole/condrocalcinoza): Condrocalcinoza (pseudoguta): ce sunt cristalele de calciu din genunchi, cum se recunoaște atacul acut la vârstnici, ce arată ecografia și cum se tratează.
 - [Boala Lyme articulații: artrita Lyme și tratament](https://orthohub.ro/articole/lyme-articulatii): Boala Lyme poate da artrită, mai ales la genunchi, la luni după o căpușă. Cum se pune diagnosticul, ce arată serologia, ce antibiotic se folosește și ce urmează.
+- [Fluorochinolone și tendinită: riscul și ce faci](https://orthohub.ro/articole/tendinita-antibiotice): Fluorochinolone și tendinită: ciprofloxacina și levofloxacina pot îmbolnăvi tendonul lui Ahile. Cât de mare e riscul, cine e mai expus și ce faci dacă te doare.
 
 ### Sport și leziuni sportive
 
@@ -395,6 +398,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Accidentări yoga: încheieturi, umeri, genunchi](https://orthohub.ro/articole/leziuni-yoga): Accidentările din yoga apar la încheieturi, umeri, genunchi, spate și ischiogambieri. Ce arată studiile, cine are risc mai mare și cum adaptezi pozițiile.
 - [Bandaj kinesio: ce face, când ajută și când nu](https://orthohub.ro/articole/kinesio-tape): Bandaj kinesio pentru genunchi, umăr, cot sau spate: cât scade durerea față de o bandă falsă, cât ții banda pe piele și de ce nu înlocuiește exercițiile.
 - [Foam roller (rola de masaj): ce face de fapt](https://orthohub.ro/articole/foam-roller): Foam roller sau rola de masaj: crește puțin mobilitatea și domolește febra musculară, dar nu rupe aderențe. Cum o folosești corect, cât timp și când o eviți.
+- [Accidentări CrossFit: cât de des apar și unde](https://orthohub.ro/articole/leziuni-crossfit): Accidentări la CrossFit: cât de frecvente sunt, de ce umărul și spatele apar primele, ce e rabdomioliza și cum te întorci la antrenament după o leziune.
 
 ### PRP, infiltrații și terapii regenerative
 
@@ -415,6 +419,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Electroterapie și magnetoterapie: ce merită](https://orthohub.ro/articole/fizioterapie-aparate): Electroterapie și magnetoterapie: ce arată studiile despre TENS, laser, ultrasunete și magnet, unde ajută cu adevărat și de ce exercițiul rămâne tratamentul de bază.
 - [Terapie cu țesut adipos în artroză: dovezi](https://orthohub.ro/articole/tesut-adipos): Terapia cu țesut adipos microfragmentat în artroza de genunchi: cum se recoltează, ce conține și ce arată studiile față de PRP, cortizon și ser fiziologic.
 - [PRP în tendinite: ce arată studiile pe tendoane](https://orthohub.ro/articole/prp-tendoane): PRP în tendinite: ce arată studiile la cot, genunchi, Ahile, călcâi și umăr. Unde ajută, unde nu și cum decidem dacă merită o infiltrație cu PRP în tendon.
+- [Cum se face PRP: de la sânge la infiltrație](https://orthohub.ro/articole/cum-se-prepara-prp): Cum se face PRP, pas cu pas: cât sânge se recoltează, ce separă centrifuga, de ce contează kitul și cât durează ședința până la infiltrația ecoghidată.
 
 ### In English
 
