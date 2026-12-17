@@ -128,6 +128,8 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Diabet și dureri articulare: umăr, mână, picior](https://orthohub.ro/articole/diabet-articulatii): Diabet și dureri articulare: legătura cu umărul înghețat, tunelul carpian, degetul în resort și piciorul Charcot, plus ce face glicemia după o infiltrație.
 - [Durere cronică: de ce rămâne și ce o poate scădea](https://orthohub.ro/articole/durere-cronica): Durere cronică, dar RMN-ul nu explică de ce? Ce e sensibilizarea sistemului nervos, cum contează somnul și stresul și cum arată un plan de exerciții gradat.
 - [Ortoped Sector 3: consultul cu ecografie](https://orthohub.ro/articole/ortoped-bucuresti-sector-3): Cauți un ortoped în Sectorul 3? Cum decurge consultul la OrthoHub, pe Calea Călărașilor 179: examinare, ecografie în aceeași ședință, acte și program.
+- [Ortoped Giurgiu: consult și pașii următori](https://orthohub.ro/articole/ortoped-giurgiu): Ortoped în Giurgiu: cum te programezi, ce se lămurește la un consult, când ai nevoie de radiografie sau RMN și ce pași pot urma în București.
+- [Edem osos RMN: ce înseamnă și cât durează](https://orthohub.ro/articole/edem-osos): Edem osos RMN pe buletin? E un semn, nu un diagnostic. Cât durează după o lovitură, la alergători și în artroză, când descarci piciorul și când te grăbești.
 
 ### Genunchi
 
@@ -296,6 +298,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Picior plat la copii: când e normal](https://orthohub.ro/articole/picior-plat-copii): Picior plat la copii: de ce arcul se formează încet, cum deosebești piciorul plat flexibil de cel rigid, când ajută sau nu branțurile și când ceri un consult.
 - [Tendinită peronieri: cauze, diagnostic, tratament](https://orthohub.ro/articole/tendinita-peronieri): Tendinita peronierilor dă durere în exteriorul gleznei, adesea după o entorsă. Cum o recunoști, ce arată ecografia dinamică și când ajută orteza sau operația.
 - [Sesamoidită: durerea de sub degetul mare](https://orthohub.ro/articole/sesamoidita): Sesamoidită: durerea de pe talpă, sub degetul mare. Cum deosebesc inflamația de fractură, ce ajută la dansatori și alergători și când se operează.
+- [Durere gleznă exterior după entorsă: cauze](https://orthohub.ro/articole/durere-glezna-exterior): Durere gleznă exterior, la luni după o entorsă? Poate veni din sinus tarsi, din tendoanele peroniere, din cartilajul talusului sau dintr-un țesut prins. Cum afli.
 
 ### Coloană și oase
 
@@ -355,6 +358,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Nordic walking: ajută la genunchi, șold și spate?](https://orthohub.ro/articole/nordic-walking): Nordic walking (mersul cu bețe) ajută dovedit în artroza de șold. La genunchi nu scade încărcarea pe teren plat. Ce arată studiile, ce bețe alegi și cum începi.
 - [Curcuma pentru artroză: ajută sau nu?](https://orthohub.ro/articole/curcuma-artroza): Curcuma pentru artroză: cât scade durerea de genunchi în studii, de ce se adaugă piper, ce risc are pentru ficat și de ce nu merge cu anticoagulante.
 - [Baston corect: în ce mână și la ce înălțime](https://orthohub.ro/articole/baston-carje): Baston corect: se ține de obicei în mâna opusă piciorului dureros, cu mânerul la nivelul încheieturii. Reglaj, scări, cârje și când alegi cadrul de mers.
+- [Proteine recuperare accidentare: ce mănânci](https://orthohub.ro/articole/proteine-recuperare): Proteine recuperare accidentare: câte grame folosesc studiile, din ce alimente le iei, dacă ajută gelatina cu vitamina C sau creatina și de ce nu ții dietă acum.
 
 ### Artrite, gută și boli inflamatorii
 
@@ -372,6 +376,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Condrocalcinoza: pseudoguta din genunchi](https://orthohub.ro/articole/condrocalcinoza): Condrocalcinoza (pseudoguta): ce sunt cristalele de calciu din genunchi, cum se recunoaște atacul acut la vârstnici, ce arată ecografia și cum se tratează.
 - [Boala Lyme articulații: artrita Lyme și tratament](https://orthohub.ro/articole/lyme-articulatii): Boala Lyme poate da artrită, mai ales la genunchi, la luni după o căpușă. Cum se pune diagnosticul, ce arată serologia, ce antibiotic se folosește și ce urmează.
 - [Fluorochinolone și tendinită: riscul și ce faci](https://orthohub.ro/articole/tendinita-antibiotice): Fluorochinolone și tendinită: ciprofloxacina și levofloxacina pot îmbolnăvi tendonul lui Ahile. Cât de mare e riscul, cine e mai expus și ce faci dacă te doare.
+- [Statine dureri musculare: cât e efect real](https://orthohub.ro/articole/statine-dureri-musculare): Statine dureri musculare: studiile cu placebo arată că puține dureri vin chiar din medicament. Cum le recunoști, ce spune CK-ul și ce faci fără să oprești singur.
 
 ### Sport și leziuni sportive
 
