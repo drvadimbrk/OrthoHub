@@ -208,6 +208,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Bursita de șold (trohanteriană): tratament](https://orthohub.ro/articole/bursita-trohanteriana): Bursita de șold, sau sindromul durerii trohanteriene: durere pe lateral. Ce o provoacă și ce arată studiile despre exerciții, cortizon, PRP și unde de șoc.
 - [Durere șold sarcină: cauze, exerciții și după naștere](https://orthohub.ro/articole/durere-sold-sarcina): Durere șold sarcină: de ce doare bazinul și simfiza, ce exerciții ajută, ce spune cercetarea despre centură și cât durează durerea de bazin după naștere.
 - [Șchiopătat la copil: sinovită de șold sau urgență](https://orthohub.ro/articole/durere-sold-copii): Șchiopătat la copil și durere de șold: cel mai des e o sinovită, care trece în câteva zile. Dacă are febră sau refuză să calce, mergi la urgențe în aceeași zi.
+- [Durere de coapsă: mușchi, nerv sau șold](https://orthohub.ro/articole/durere-coapsa): Durere de coapsă în față, pe lateral sau în spate: cum deosebești mușchiul de nerv și de șold, când poate fi tromboză și ce investigații au sens.
 
 ### Umăr
 
@@ -272,6 +273,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Canalul Guyon: amorțeala degetului mic](https://orthohub.ro/articole/sindrom-canal-guyon): Canalul Guyon și nervul ulnar: de ce amorțește degetul mic la bicicliști, cum îl deosebești de problema de la cot, ce arată ecografia și ce schimbi pe ghidon.
 - [Chist pe deget lângă unghie: chistul mucoid](https://orthohub.ro/articole/chist-mucoid-deget): Chist pe deget, lângă unghie, cu lichid gelatinos? De obicei e un chist mucoid, legat de artroza articulației de sub el. De ce revine și cum se tratează.
 - [Durere la încheietură la flotări: ce schimbi](https://orthohub.ro/articole/durere-incheietura-flotari): Durere la încheietură la flotări, la scândură sau la yoga? De ce doare dosul mâinii, ce e chistul ascuns, ce adaptări ajută și când vii la consult.
+- [Durere degetul mare mână: cum afli de unde vine](https://orthohub.ro/articole/durere-mana-degetul-mare): Durere la degetul mare al mâinii: cum deosebești De Quervain de rizartroză, degetul în resort sau o entorsă, ce teste se fac și când mergi la medic.
 
 ### Picior și gleznă
 
@@ -303,6 +305,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Sesamoidită: durerea de sub degetul mare](https://orthohub.ro/articole/sesamoidita): Sesamoidită: durerea de pe talpă, sub degetul mare. Cum deosebesc inflamația de fractură, ce ajută la dansatori și alergători și când se operează.
 - [Durere gleznă exterior după entorsă: cauze](https://orthohub.ro/articole/durere-glezna-exterior): Durere gleznă exterior, la luni după o entorsă? Poate veni din sinus tarsi, din tendoanele peroniere, din cartilajul talusului sau dintr-un țesut prins. Cum afli.
 - [Entorsa înaltă de gleznă: recuperare și operație](https://orthohub.ro/articole/glezna-sindesmoza): Entorsa înaltă de gleznă (sindesmoză): cum o recunoști, de ce se vindecă mai greu, când e stabilă, când se operează și în cât timp revii la sport.
+- [Picior diabetic Charcot: semne și ce faci](https://orthohub.ro/articole/picior-diabetic): Picior diabetic Charcot: un picior cald și umflat, chiar fără durere, e urgență. Cum se pune diagnosticul, de ce nu mai calci și cum previi ulcerul.
 
 ### Coloană și oase
 
@@ -408,6 +411,8 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Bandaj kinesio: ce face, când ajută și când nu](https://orthohub.ro/articole/kinesio-tape): Bandaj kinesio pentru genunchi, umăr, cot sau spate: cât scade durerea față de o bandă falsă, cât ții banda pe piele și de ce nu înlocuiește exercițiile.
 - [Foam roller (rola de masaj): ce face de fapt](https://orthohub.ro/articole/foam-roller): Foam roller sau rola de masaj: crește puțin mobilitatea și domolește febra musculară, dar nu rupe aderențe. Cum o folosești corect, cât timp și când o eviți.
 - [Accidentări CrossFit: cât de des apar și unde](https://orthohub.ro/articole/leziuni-crossfit): Accidentări la CrossFit: cât de frecvente sunt, de ce umărul și spatele apar primele, ce e rabdomioliza și cum te întorci la antrenament după o leziune.
+- [Contuzie la coapsă: ce faci în primele 24 h](https://orthohub.ro/articole/contuzie-coapsa): Contuzie la coapsă după o lovitură la fotbal: de ce ții genunchiul îndoit în primele 24 de ore, de ce eviți masajul și care sunt semnele de urgență.
+- [Durere de călcâi la copil: boala Sever](https://orthohub.ro/articole/boala-sever): Durere de călcâi la copil între 8 și 15 ani: cum recunoști boala Sever, ce ajută (încărcare, talonete), cât durează și când cauți altă cauză.
 
 ### PRP, infiltrații și terapii regenerative
 
