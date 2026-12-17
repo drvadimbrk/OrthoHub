@@ -130,6 +130,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Ortoped Sector 3: consultul cu ecografie](https://orthohub.ro/articole/ortoped-bucuresti-sector-3): Cauți un ortoped în Sectorul 3? Cum decurge consultul la OrthoHub, pe Calea Călărașilor 179: examinare, ecografie în aceeași ședință, acte și program.
 - [Ortoped Giurgiu: consult și pașii următori](https://orthohub.ro/articole/ortoped-giurgiu): Ortoped în Giurgiu: cum te programezi, ce se lămurește la un consult, când ai nevoie de radiografie sau RMN și ce pași pot urma în București.
 - [Edem osos RMN: ce înseamnă și cât durează](https://orthohub.ro/articole/edem-osos): Edem osos RMN pe buletin? E un semn, nu un diagnostic. Cât durează după o lovitură, la alergători și în artroză, când descarci piciorul și când te grăbești.
+- [Fumatul și vindecarea fracturilor: cât contează](https://orthohub.ro/articole/fumat-oase): Fumat și vindecare fracturi: de ce se sudează osul mai greu la fumători, ce riscuri are operația și cu câte săptămâni înainte merită să te lași.
 
 ### Genunchi
 
@@ -181,6 +182,8 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Ce nu ai voie să faci cu artroză de genunchi](https://orthohub.ro/articole/gonartroza-ce-sa-eviti): Ce nu ai voie să faci cu artroză de genunchi: lista reală e scurtă. Ce declanșează puseele, ce grăbește uzura și de ce scările și alergarea nu sunt interzise.
 - [Plică sinovială genunchi: simptome și tratament](https://orthohub.ro/articole/plica-sinoviala): Plica sinovială din genunchi e o cută normală, pe care o au 8 din 10 oameni. Când doare, cum o deosebești de menisc, ce exerciții faci și când se operează.
 - [Durere după meniscectomie: cauze și tratament](https://orthohub.ro/articole/genunchi-dupa-menisc-operat): Durere după meniscectomie, la luni sau ani de la operația de menisc: cum deosebești artroza, o ruptură nouă și suferința osului și ce exerciții ajută.
+- [Durere genunchi în față: harta cauzelor](https://orthohub.ro/articole/durere-genunchi-fata): Durere de genunchi în față, sub rotulă sau lângă ea? Locul exact îți spune dacă vine din rotulă, din tendon, din grăsimea Hoffa, din plică sau dintr-o bursă.
+- [Slăbit și dureri de genunchi: cât contează](https://orthohub.ro/articole/slabit-dureri-genunchi): Slăbit și dureri de genunchi: cât ajută fiecare kilogram, de ce dieta cu exerciții bate dieta singură, ce loc au GLP-1 și ce nu se schimbă în articulație.
 
 ### Șold și coapsă
 
@@ -299,6 +302,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Tendinită peronieri: cauze, diagnostic, tratament](https://orthohub.ro/articole/tendinita-peronieri): Tendinita peronierilor dă durere în exteriorul gleznei, adesea după o entorsă. Cum o recunoști, ce arată ecografia dinamică și când ajută orteza sau operația.
 - [Sesamoidită: durerea de sub degetul mare](https://orthohub.ro/articole/sesamoidita): Sesamoidită: durerea de pe talpă, sub degetul mare. Cum deosebesc inflamația de fractură, ce ajută la dansatori și alergători și când se operează.
 - [Durere gleznă exterior după entorsă: cauze](https://orthohub.ro/articole/durere-glezna-exterior): Durere gleznă exterior, la luni după o entorsă? Poate veni din sinus tarsi, din tendoanele peroniere, din cartilajul talusului sau dintr-un țesut prins. Cum afli.
+- [Entorsa înaltă de gleznă: recuperare și operație](https://orthohub.ro/articole/glezna-sindesmoza): Entorsa înaltă de gleznă (sindesmoză): cum o recunoști, de ce se vindecă mai greu, când e stabilă, când se operează și în cât timp revii la sport.
 
 ### Coloană și oase
 
@@ -425,6 +429,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Terapie cu țesut adipos în artroză: dovezi](https://orthohub.ro/articole/tesut-adipos): Terapia cu țesut adipos microfragmentat în artroza de genunchi: cum se recoltează, ce conține și ce arată studiile față de PRP, cortizon și ser fiziologic.
 - [PRP în tendinite: ce arată studiile pe tendoane](https://orthohub.ro/articole/prp-tendoane): PRP în tendinite: ce arată studiile la cot, genunchi, Ahile, călcâi și umăr. Unde ajută, unde nu și cum decidem dacă merită o infiltrație cu PRP în tendon.
 - [Cum se face PRP: de la sânge la infiltrație](https://orthohub.ro/articole/cum-se-prepara-prp): Cum se face PRP, pas cu pas: cât sânge se recoltează, ce separă centrifuga, de ce contează kitul și cât durează ședința până la infiltrația ecoghidată.
+- [PRP și doping la sportivi: ce spune lista WADA](https://orthohub.ro/articole/prp-doping): PRP și doping la sportivi: injectat local, PRP nu e interzis de WADA. Ce rămâne interzis (factori de creștere izolați, cortizon în competiție) și ce acte păstrezi.
 
 ### In English
 
