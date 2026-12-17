@@ -127,6 +127,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Proceduri minim invazive în ortopedie](https://orthohub.ro/articole/interventii-minim-invazive-ortopedie): Chirurgie și proceduri minim invazive în ortopedie: ce sunt, când au sens, ce arată studiile despre riscuri și 5 întrebări de pus medicului înainte să alegi.
 - [Diabet și dureri articulare: umăr, mână, picior](https://orthohub.ro/articole/diabet-articulatii): Diabet și dureri articulare: legătura cu umărul înghețat, tunelul carpian, degetul în resort și piciorul Charcot, plus ce face glicemia după o infiltrație.
 - [Durere cronică: de ce rămâne și ce o poate scădea](https://orthohub.ro/articole/durere-cronica): Durere cronică, dar RMN-ul nu explică de ce? Ce e sensibilizarea sistemului nervos, cum contează somnul și stresul și cum arată un plan de exerciții gradat.
+- [Ortoped Sector 3: consultul cu ecografie](https://orthohub.ro/articole/ortoped-bucuresti-sector-3): Cauți un ortoped în Sectorul 3? Cum decurge consultul la OrthoHub, pe Calea Călărașilor 179: examinare, ecografie în aceeași ședință, acte și program.
 
 ### Genunchi
 
@@ -176,6 +177,8 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Osteonecroză genunchi (SONK): durere bruscă](https://orthohub.ro/articole/osteonecroza-genunchi): Osteonecroza genunchiului (SONK): durere bruscă pe interior la vârstnici. Legătura cu meniscul, cum o arată RMN-ul, descărcarea și când se discută operația.
 - [Genunchi blocat: cauze, urgență și ce faci](https://orthohub.ro/articole/blocaj-genunchi): Genunchi blocat și nu mai poți întinde piciorul? Cum deosebești blocajul adevărat de cel dat de durere, ce faci în primele ore și cât de repede mergi la medic.
 - [Ce nu ai voie să faci cu artroză de genunchi](https://orthohub.ro/articole/gonartroza-ce-sa-eviti): Ce nu ai voie să faci cu artroză de genunchi: lista reală e scurtă. Ce declanșează puseele, ce grăbește uzura și de ce scările și alergarea nu sunt interzise.
+- [Plică sinovială genunchi: simptome și tratament](https://orthohub.ro/articole/plica-sinoviala): Plica sinovială din genunchi e o cută normală, pe care o au 8 din 10 oameni. Când doare, cum o deosebești de menisc, ce exerciții faci și când se operează.
+- [Durere după meniscectomie: cauze și tratament](https://orthohub.ro/articole/genunchi-dupa-menisc-operat): Durere după meniscectomie, la luni sau ani de la operația de menisc: cum deosebești artroza, o ruptură nouă și suferința osului și ce exerciții ajută.
 
 ### Șold și coapsă
 
@@ -239,6 +242,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Exerciții epicondilită (cot de tenismen) acasă](https://orthohub.ro/articole/epicondilita-exercitii): Exerciții pentru epicondilită pe care le faci acasă: izometrice, excentrice și cu bara flexibilă, în 3 etape pe 12 săptămâni, plus cât are voie să doară cotul.
 - [Pronație dureroasă copil: cotul tras și ce faci](https://orthohub.ro/articole/cot-tras-copii): Pronație dureroasă copil: cotul tras apare când cel mic e tras de braț. Cum îl recunoști, ce manevră îl repune, de ce nu încerci singur și cum previi repetarea.
 - [Fractură cap radial: cât durează vindecarea](https://orthohub.ro/articole/fractura-cap-radial): Fractura capului radial apare după o cădere pe mână. Cât durează vindecarea, când ajunge gipsul scurt, când se operează și cum eviți redoarea cotului.
+- [Durere de cot: ce spune locul în care doare](https://orthohub.ro/articole/durere-cot): Durere de cot în exterior, în interior, în față sau în spate? Cauzele frecvente pe zone, testele pe care le poți face acasă și când ai nevoie de radiografie.
 
 ### Mână și încheietură
 
@@ -348,6 +352,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Bicicletă artroză genunchi: cât și cum pedalezi](https://orthohub.ro/articole/bicicleta-genunchi): Bicicletă și artroză de genunchi: ce arată studiile, cum reglezi șaua și cu ce durată începi, pentru mai puțină durere, fără să-ți forțezi genunchiul.
 - [Pilates pentru durerea de spate: ce spun studiile](https://orthohub.ro/articole/pilates-spate): Pilates pentru durere de spate: cât ajută față de alte exerciții, de câte ori pe săptămână îl faci, ce mișcări adaptezi la hernie sau osteoporoză și cum începi.
 - [Nordic walking: ajută la genunchi, șold și spate?](https://orthohub.ro/articole/nordic-walking): Nordic walking (mersul cu bețe) ajută dovedit în artroza de șold. La genunchi nu scade încărcarea pe teren plat. Ce arată studiile, ce bețe alegi și cum începi.
+- [Curcuma pentru artroză: ajută sau nu?](https://orthohub.ro/articole/curcuma-artroza): Curcuma pentru artroză: cât scade durerea de genunchi în studii, de ce se adaugă piper, ce risc are pentru ficat și de ce nu merge cu anticoagulante.
 
 ### Artrite, gută și boli inflamatorii
 
