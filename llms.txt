@@ -126,6 +126,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Întrebări pentru chirurg înainte de proteză](https://orthohub.ro/articole/intrebari-inainte-de-proteza): 10 întrebări de pus chirurgului înainte de o proteză de genunchi sau de șold: indicația, alternativele, riscurile, recuperarea și așteptările realiste.
 - [Proceduri minim invazive în ortopedie](https://orthohub.ro/articole/interventii-minim-invazive-ortopedie): Chirurgie și proceduri minim invazive în ortopedie: ce sunt, când au sens, ce arată studiile despre riscuri și 5 întrebări de pus medicului înainte să alegi.
 - [Diabet și dureri articulare: umăr, mână, picior](https://orthohub.ro/articole/diabet-articulatii): Diabet și dureri articulare: legătura cu umărul înghețat, tunelul carpian, degetul în resort și piciorul Charcot, plus ce face glicemia după o infiltrație.
+- [Durere cronică: de ce rămâne și ce o poate scădea](https://orthohub.ro/articole/durere-cronica): Durere cronică, dar RMN-ul nu explică de ce? Ce e sensibilizarea sistemului nervos, cum contează somnul și stresul și cum arată un plan de exerciții gradat.
 
 ### Genunchi
 
@@ -173,6 +174,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Durere de genunchi la copii: cauze și semne](https://orthohub.ro/articole/durere-genunchi-copii): Durere de genunchi la copii și adolescenți: Osgood-Schlatter, durere sub rotulă, osteocondrită și durerea venită din șold. Ce e banal și ce cere consult.
 - [Ruptura de tendon cvadricipital și rotulian](https://orthohub.ro/articole/ruptura-tendon-cvadricipital): Ruptura de tendon cvadricipital sau rotulian: cum o recunoști, ce arată ecografia, de ce contează operația în primele 3 săptămâni și ce riscuri există.
 - [Osteonecroză genunchi (SONK): durere bruscă](https://orthohub.ro/articole/osteonecroza-genunchi): Osteonecroza genunchiului (SONK): durere bruscă pe interior la vârstnici. Legătura cu meniscul, cum o arată RMN-ul, descărcarea și când se discută operația.
+- [Genunchi blocat: cauze, urgență și ce faci](https://orthohub.ro/articole/blocaj-genunchi): Genunchi blocat și nu mai poți întinde piciorul? Cum deosebești blocajul adevărat de cel dat de durere, ce faci în primele ore și cât de repede mergi la medic.
 
 ### Șold și coapsă
 
@@ -221,6 +223,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Durere umăr stâng: când nu vine de la umăr](https://orthohub.ro/articole/durere-umar-stang): Durere umăr stâng: cum deosebești o problemă a umărului de una a inimii sau a plămânului. Semne de urgență, testul mișcării și când mergi la ortoped.
 - [Fractura de humerus proximal la vârstnici](https://orthohub.ro/articole/fractura-humerus): Fractura de humerus proximal (de umăr) la vârstnici: de ce adesea nu se operează, ce arată PROFHER și Cochrane, cum decurge recuperarea și rolul osteoporozei.
 - [Leziune SLAP umăr: aruncători, sală și operație](https://orthohub.ro/articole/leziune-slap): Leziune SLAP la umăr: ce e labrumul superior, de ce apare la aruncători și în sală, cum o diagnostichez și când alegem repararea sau tenodeza bicepsului.
+- [Bloc nerv suprascapular: când ajută umărul](https://orthohub.ro/articole/bloc-nerv-suprascapular): Bloc de nerv suprascapular pentru durerea cronică de umăr: cum se face ecoghidat, cât ține, ce arată studiile în umărul înghețat, artroză și rupturi de coafă.
 
 ### Cot
 
@@ -340,6 +343,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Tai chi pentru artroză: ce arată studiile](https://orthohub.ro/articole/tai-chi-artroza): Tai chi în artroza de genunchi a dat rezultate similare cu kinetoterapia într-un studiu randomizat. Ce spun studiile despre durere, echilibru și căderi.
 - [Omega 3 pentru articulații: ajută la artroză?](https://orthohub.ro/articole/omega-3-articulatii): Omega 3 pentru articulații: ce arată studiile mari în artroză și în artrita reumatoidă, ce doze s-au testat și ce riscuri au dozele mari de ulei de pește.
 - [Bicicletă artroză genunchi: cât și cum pedalezi](https://orthohub.ro/articole/bicicleta-genunchi): Bicicletă și artroză de genunchi: ce arată studiile, cum reglezi șaua și cu ce durată începi, pentru mai puțină durere, fără să-ți forțezi genunchiul.
+- [Pilates pentru durerea de spate: ce spun studiile](https://orthohub.ro/articole/pilates-spate): Pilates pentru durere de spate: cât ajută față de alte exerciții, de câte ori pe săptămână îl faci, ce mișcări adaptezi la hernie sau osteoporoză și cum începi.
 
 ### Artrite, gută și boli inflamatorii
 
@@ -380,6 +384,7 @@ Index complet al articolelor: https://orthohub.ro/articole
 - [Accidentări la fotbal: efecte pe termen lung](https://orthohub.ro/articole/accidentari-fotbal-termen-lung): Accidentările la fotbal și artroza de după: cât crește riscul după o leziune de ligament încrucișat sau menisc, ce arată studiile și cum te protejezi.
 - [Sindrom compartimental cronic: cauze și tratament](https://orthohub.ro/articole/sindrom-compartimental-cronic): Sindromul compartimental cronic de efort dă gambe încordate la alergare. Cum îl deosebești de periostită, ce spun studiile și când se discută fasciotomia.
 - [Accidentări yoga: încheieturi, umeri, genunchi](https://orthohub.ro/articole/leziuni-yoga): Accidentările din yoga apar la încheieturi, umeri, genunchi, spate și ischiogambieri. Ce arată studiile, cine are risc mai mare și cum adaptezi pozițiile.
+- [Bandaj kinesio: ce face, când ajută și când nu](https://orthohub.ro/articole/kinesio-tape): Bandaj kinesio pentru genunchi, umăr, cot sau spate: cât scade durerea față de o bandă falsă, cât ții banda pe piele și de ce nu înlocuiește exercițiile.
 
 ### PRP, infiltrații și terapii regenerative
 
