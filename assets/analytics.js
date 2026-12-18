@@ -141,6 +141,7 @@
     if (!href) return null;
     var h = href.trim();
     if (/^tel:/i.test(h)) return 'call_click';
+    if (/^(https?:)?\/\/([\w-]+\.)?calendly\.com\//i.test(h)) return 'booking_click';
     if (/wa\.me|api\.whatsapp\.com|whatsapp:/i.test(h)) return 'whatsapp_click';
     if (/google\.[a-z.]+\/maps|maps\.google\.[a-z.]+|maps\.app\.goo\.gl|goo\.gl\/maps/i.test(h)) {
       return 'directions_click';
